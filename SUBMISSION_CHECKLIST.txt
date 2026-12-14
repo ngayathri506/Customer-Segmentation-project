@@ -1,0 +1,7 @@
+Before submitting:
+1. Open the notebook and run all cells from top to bottom.
+2. Read the report and confirm you understand the method and limitations.
+3. Keep the synthetic-data disclosure visible. Do not describe simulated records as real customers.
+4. If your internship requires a real/public dataset, replace the input CSV with an approved source and rerun the notebook/report.
+5. Upload the whole project folder to a public GitHub repository only if you are comfortable making all included files public.
+6. Copy the GitHub repository URL into the submission form.
